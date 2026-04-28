@@ -264,20 +264,31 @@ def print_recipe(recipe_name, recipe_info):
     print(f"  Effect: {effect}")
     print(f"  Hearts: {hearts}")
 
-# Run the recipe planner
-def main():
-    inventory = load_inventory(inventory_path)
-    recipe_rules = load_recipe_rules(recipe_rules_path)
-    recipes = load_recipes(recipes_path)
 
-    makeable_recipes = []
+#Check a certain item
+def recipe_uses_inventory_item(recipe_info, item_name, recipe_rules):
+    requirement = normalize_text(recipe_info["requirement_expression"])
+    item_name = normalize_text(item_name)
 
-    for recipe_name, recipe_info in recipes.items():
-        requirement = recipe_info["requirement_expression"]
+    # Direct exact-item match.
+    # Example: "Apple + Goat Butter" contains "apple"
+    if item_name in requirement:
+        return True
 
-        if can_make_simple_requirement(requirement, recipe_rules, inventory):
-            makeable_recipes.append((recipe_name, recipe_info))
+    # Category match.
+    # Example: user searches "Mighty Porgy"
+    # Recipe says "Any fish"
+    for requirement_text, category_key in requirement_to_category.items():
+        if requirement_text in requirement:
+            possible_ingredients = recipe_rules.get(category_key, [])
 
+            if item_name in possible_ingredients:
+                return True
+
+    return False
+
+#Group recipes
+def print_grouped_recipe_output(makeable_recipes):
     print(f"\nTotal recipes you can make: {len(makeable_recipes)}")
 
     method_counts = {}
@@ -307,7 +318,6 @@ def main():
     else:
         for recipe_name, recipe_info in full_recovery_recipes:
             print_recipe(recipe_name, recipe_info)
-
 
     print("\n=== Best Numeric Healing Recipes ===")
 
@@ -381,5 +391,60 @@ def main():
             for recipe_name, recipe_info in matching_recipes:
                 print_recipe(recipe_name, recipe_info)
 
+# Run the recipe planner
+def main():
+    inventory = load_inventory(inventory_path)
+    recipe_rules = load_recipe_rules(recipe_rules_path)
+    recipes = load_recipes(recipes_path)
+
+    makeable_recipes = []
+
+    for recipe_name, recipe_info in recipes.items():
+        requirement = recipe_info["requirement_expression"]
+
+        if can_make_simple_requirement(requirement, recipe_rules, inventory):
+            makeable_recipes.append((recipe_name, recipe_info))
+
+    print("\nBOTW Recipe Planner")
+    print("===================")
+    print("1. Look up recipes using one inventory item")
+    print("2. Analyze my whole inventory")
+    
+    choice = input("\nChoose 1 or 2: ").strip()
+
+    if choice == "1":
+        item_name = input("Enter an inventory item name: ").strip()
+        normalized_item_name = normalize_text(item_name)
+
+        if normalized_item_name not in inventory:
+            print(f"\nYou do not have '{item_name}' in your inventory.")
+            return
+
+        matching_recipes = []
+
+        for recipe_name, recipe_info in makeable_recipes:
+            if recipe_uses_inventory_item(recipe_info, normalized_item_name, recipe_rules):
+                matching_recipes.append((recipe_name, recipe_info))
+
+        print(f"\nRecipes you can make using {item_name}: {len(matching_recipes)}")
+
+        if not matching_recipes:
+            print("- None")
+        else:
+            matching_recipes = sorted(
+                matching_recipes,
+                key=lambda recipe_pair: get_heart_sort_value(recipe_pair[1]),
+                reverse=True
+            )
+
+            for recipe_name, recipe_info in matching_recipes:
+                print_recipe(recipe_name, recipe_info)
+
+    elif choice == "2":
+        print_grouped_recipe_output(makeable_recipes)
+
+    else:
+        print("\nInvalid choice. Please run the program again and choose 1 or 2.")
+        
 if __name__ == "__main__":
     main()
