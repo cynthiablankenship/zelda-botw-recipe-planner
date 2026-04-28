@@ -2,16 +2,18 @@ import csv
 from pathlib import Path
 
 #Define variables for the inventory path, recipe rules, and recipe csv files
-inventory_path = Path("C:/Users/vikti/OneDrive/Documents/GitHub/zelda-botw-recipe-planner/data/inventory.csv")
-recipe_rules_path = Path("C:/Users/vikti/OneDrive/Documents/GitHub/zelda-botw-recipe-planner/data/botw_ingredient_category_map.csv")
-recipes_path = Path("C:/Users/vikti/OneDrive/Documents/GitHub/zelda-botw-recipe-planner/data/botw_recipe_templates.csv")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
+
+inventory_path = DATA_DIR / "inventory.csv"
+recipe_rules_path = DATA_DIR / "botw_ingredient_category_map.csv"
+recipes_path = DATA_DIR / "botw_recipe_templates.csv"
 
 #Normalize text
 def normalize_text(text):
     return " ".join(text.strip().lower().split())
 
 #Dictionary translation from the recipe csv listings to the rules csv categories
-
 requirement_to_category = {
     "any fish": "any_fish",
     "any mushroom": "any_mushroom",
@@ -391,7 +393,7 @@ def print_grouped_recipe_output(makeable_recipes):
             for recipe_name, recipe_info in matching_recipes:
                 print_recipe(recipe_name, recipe_info)
 
-# Run the recipe planner
+# Run the recipe planner. For option 2, print the top 15 numeric healing recipes, plus all matching weather/useful-effect recipes
 def main():
     inventory = load_inventory(inventory_path)
     recipe_rules = load_recipe_rules(recipe_rules_path)
@@ -445,6 +447,6 @@ def main():
 
     else:
         print("\nInvalid choice. Please run the program again and choose 1 or 2.")
-        
+
 if __name__ == "__main__":
     main()
