@@ -393,6 +393,47 @@ def print_grouped_recipe_output(makeable_recipes):
             for recipe_name, recipe_info in matching_recipes:
                 print_recipe(recipe_name, recipe_info)
 
+#Writes my inventory disctionary back to inventory.csv
+def save_inventory(inventory_path, inventory):
+    with open(inventory_path, "w", newline="", encoding="utf-8") as inventory_file:
+        fieldnames = ["ingredient_name", "quantity"]
+        writer = csv.DictWriter(inventory_file, fieldnames=fieldnames)
+
+        writer.writeheader()
+
+        for item_name, quantity in sorted(inventory.items()):
+            writer.writerow({
+                "ingredient_name": item_name,
+                "quantity": quantity,
+            })
+
+#Update inventory
+def add_or_update_inventory_item(inventory_path, inventory):
+    item_name = input("Enter item name: ").strip()
+
+    if not item_name:
+        print("Item name cannot be blank.")
+        return
+
+    normalized_item_name = normalize_text(item_name)
+
+    quantity_text = input("Enter quantity: ").strip()
+
+    try:
+        quantity = int(quantity_text)
+    except ValueError:
+        print("Quantity must be a whole number.")
+        return
+
+    if quantity < 0:
+        print("Quantity cannot be negative.")
+        return
+
+    inventory[normalized_item_name] = quantity
+    save_inventory(inventory_path, inventory)
+
+    print(f"Saved {item_name} with quantity {quantity}.")
+
 # Run the recipe planner. For option 2, print the top 15 numeric healing recipes, plus all matching weather/useful-effect recipes
 def main():
     inventory = load_inventory(inventory_path)
@@ -411,8 +452,10 @@ def main():
     print("===================")
     print("1. Look up recipes using one inventory item")
     print("2. Analyze my whole inventory")
+    print("3. Add or update an inventory item")
+    print("4. Quit")
     
-    choice = input("\nChoose 1 or 2: ").strip()
+    choice = input("\nChoose 1, 2, 3, or 4: ").strip()
 
     if choice == "1":
         item_name = input("Enter an inventory item name: ").strip()
@@ -445,8 +488,14 @@ def main():
     elif choice == "2":
         print_grouped_recipe_output(makeable_recipes)
 
+    elif choice == "3":
+        add_or_update_inventory_item(inventory_path, inventory)
+
+    elif choice == "4":
+        print("Goodbye.")
+
     else:
-        print("\nInvalid choice. Please run the program again and choose 1 or 2.")
+        print("\nInvalid choice. Please run the program again and choose 1, 2, 3, or 4.")
 
 if __name__ == "__main__":
     main()
