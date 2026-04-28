@@ -1,0 +1,222 @@
+category,recipe_name,requirement_expression,effect_or_bonus,min_hearts_restored,max_hearts_restored,min_selling_price_rupees,max_selling_price_rupees,notes,source_url
+Simple Meals,Copious Meat Skewers,Any four different raw meats,Depends on ingredients,13,24,160,380,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Copious Mushroom Skewers,Any four different mushrooms,Depends on ingredients,4,19,40,120,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Copious Seafood Skewers,Any four different fish,Depends on ingredients,2,Full Recovery +10,60,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Fish and Mushroom Skewer,Any fish + any mushroom,Depends on ingredients,3,Full Recovery +20,20,270,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Fish Skewer,Any fish,Depends on ingredients,2,Full Recovery +20,10,280,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Gourmet Spiced Meat Skewer,Raw Gourmet Meat or Raw Whole Bird + Goron Spice,No default bonus,6,24,70,410,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Meat Skewer,Any raw meat,No default bonus,2,27 or Full Recovery,20,490,High-tier meats can full restore,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Meat and Mushroom Skewer,Any meat + any mushroom,Depends on ingredients,3,26,20,440,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Mushroom Skewer,Any mushroom,Depends on ingredients,1,10,10,210,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Prime Spiced Meat Skewer,Raw Prime Meat or Raw Bird Thigh + Goron Spice,No default bonus,3,12,40,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Spiced Meat Skewer,Raw Meat or Raw Bird Drumstick + Goron Spice,No default bonus,2,8,30,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Simple Meals,Seafood Skewer,Any crab or snail,Depends on ingredients,2,10,10,150,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Fruit and Mushroom Mix,Any fruit + any mushroom,Depends on ingredients,2,26,10,190,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Gourmet Meat and Seafood Fry,Raw Gourmet Meat or Raw Whole Bird + any fish,No default bonus,8,26,80,450,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Meat and Seafood Fry,Raw Meat or Raw Bird Drumstick + any fish,No default bonus,4,10,30,250,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Spicy Pepper Seafood,Any fish + Spicy Pepper,Cold resistance,3,9,20,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Spicy Pepper Steak,Any meat + Spicy Pepper,Cold resistance,3,25,20,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Prime Meat and Seafood Fry,Raw Prime Meat or Raw Bird Thigh + any fish,No default bonus,5,11,40,270,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Steamed Fish,Any fish + any vegetable,Depends on ingredients,2,24,20,400,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Steamed Fruit,Any fruit + any vegetable,Depends on ingredients,1,28,10,380,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Steamed Meat,Any meat + any vegetable,Depends on ingredients,2,28,20,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Savory Mixed,Steamed Mushrooms,Any mushroom + any vegetable,Depends on ingredients,1,18,10,380,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Creamy Meat Soup,Any raw meat + any herb + Fresh Milk + Rock Salt,Depends on herb,3,15,40,240,"Herb must be Safflina, Swift Violet, Mighty Thistle, Armoranth, Blue Nightshade, or Silent Princess",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Glazed Meat,Any meat + Courser Bee Honey,Stamina recovery if no conflicting effect,6,28,40,420,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Gourmet Meat and Rice Bowl,Raw Gourmet Meat or Raw Whole Bird + Hylian Rice + Rock Salt,No default bonus,9,20,90,310,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Gourmet Meat Curry,Raw Gourmet Meat + Hylian Rice + Goron Spice,No default bonus,8,20,90,320,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Gourmet Meat Stew,Raw Gourmet Meat + Goat Butter + Fresh Milk + Tabantha Wheat,No default bonus,9,20,110,230,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Gourmet Poultry Curry,Raw Whole Bird + Hylian Rice + Goron Spice,No default bonus,8,20,90,320,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Gourmet Poultry Pilaf,Raw Whole Bird + Bird Egg + Goat Butter + Hylian Rice,No default bonus,10,16,110,230,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meat and Rice Bowl,Raw Meat or Raw Bird Drumstick + Hylian Rice + Rock Salt,No default bonus,4,8,30,90,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meat Curry,Raw Meat + Hylian Rice + Goron Spice,No default bonus,4,8,40,90,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meat Pie,Any raw meat + Tabantha Wheat + Goat Butter + Rock Salt,No default bonus,4,14,40,220,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meat Stew,Raw Meat + Goat Butter + Fresh Milk + Tabantha Wheat,No default bonus,5,10,40,70,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meat-Stuffed Pumpkins,Any raw meat + Fortified Pumpkin,Defense boost,3,27,30,410,Always Tough unless other effect ingredients are added,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Meaty Rice Balls,Any raw meat + Hylian Rice,No default bonus,4,26,20,400,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Poultry Curry,Raw Bird Drumstick + Hylian Rice + Goron Spice,No default bonus,6,8,40,90,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Poultry Pilaf,Raw Bird Drumstick + Bird Egg + Goat Butter + Hylian Rice,No default bonus,6,8,40,70,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Prime Meat and Rice Bowl,Raw Prime Meat or Raw Bird Thigh + Hylian Rice + Rock Salt,No default bonus,5,11,50,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Prime Meat Curry,Raw Prime Meat + Hylian Rice + Goron Spice,No default bonus,5,11,50,150,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Prime Meat Stew,Raw Prime Meat + Goat Butter + Fresh Milk + Tabantha Wheat,No default bonus,6,12,60,110,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Prime Poultry Curry,Raw Bird Thigh + Hylian Rice + Goron Spice,No default bonus,5,11,50,150,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Prime Poultry Pilaf,Raw Bird Thigh + Bird Egg + Goat Butter + Hylian Rice,No default bonus,7,10,60,110,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Salt-Grilled Gourmet Meat,Raw Gourmet Meat or Raw Whole Bird + Rock Salt,No default bonus,9,24,70,400,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Salt-Grilled Meat,Raw Meat or Raw Bird Drumstick + Rock Salt,No default bonus,2,8,20,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Meat-based,Salt-Grilled Prime Meat,Raw Prime Meat or Raw Bird Thigh + Rock Salt,No default bonus,3,12,30,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Clam Chowder,Hearty Blueshell Snail + Goat Butter + Fresh Milk + Tabantha Wheat,Extra hearts,N/A,11,60,130,Hearty can override normal healing,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Crab Omelet with Rice,Any crab + Bird Egg + Rock Salt + Hylian Rice,Depends on crab,6,14,40,110,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Crab Stir-Fry,Any crab + Goron Spice,Depends on crab,2,26,30,130,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Crab Risotto,Any crab + Rock Salt + Hylian Rice + Goat Butter,Depends on crab,4,10,50,110,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Creamy Seafood Soup,Any seafood + any herb + Rock Salt + Fresh Milk,Depends on ingredients,3,22,20,160,"Herb must be Safflina, Swift Violet, Mighty Thistle, Armoranth, Blue Nightshade, or Silent Princess",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Fish Pie,Any seafood + Rock Salt + Goat Butter + Tabantha Wheat,Depends on seafood,4,6,40,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Glazed Seafood,Any seafood + Courser Bee Honey,Stamina recovery unless conflicting effect fish added,6,18,30,260,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Porgy Meunière,Any porgy + Goat Butter + Tabantha Wheat,Depends on porgy,2,6,40,160,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Salmon Meunière,Hearty Salmon + Goat Butter + Tabantha Wheat,Extra hearts,N/A,14,40,160,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Salmon Risotto,Hearty Salmon + Rock Salt + Hylian Rice + Goat Butter,Extra hearts,N/A,14,50,110,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Salt-Grilled Crab,Any crab + Rock Salt,Depends on crab,2,26,30,120,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Salt-Grilled Fish,Any fish + Rock Salt,Depends on fish,2,14,20,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Seafood Meunière,Any seafood + Goat Butter + Tabantha Wheat,Depends on seafood,2,6,40,160,Hearty Salmon or porgy changes result,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Seafood Rice Balls,Any fish + Hylian Rice,Depends on fish,4,10,20,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Seafood Curry,Hearty Blueshell Snail or any porgy + Hylian Rice + Goron Spice,Depends on seafood,4,20,40,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Seafood Fried Rice,Hearty Blueshell Snail or any porgy + Hylian Rice + Rock Salt,Depends on seafood,4,18,40,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Seafood-based,Seafood Paella,Any porgy + Hearty Blueshell Snail + Rock Salt + Goat Butter + Hylian Rice,Extra hearts,12,12,100,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Carrot Stew,Any carrot + Goat Butter + Fresh Milk + Tabantha Wheat,Depends on carrot,4,15,40,200,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Copious Fried Wild Greens,Any four different vegetables,Depends on vegetables,0.25,23,10,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Cream of Vegetable Soup,Any vegetable + Fresh Milk + Rock Salt,Depends on vegetable,1,3,20,40,"Use Safflina, Swift Violet, Mighty Thistle, Armoranth, Blue Nightshade or Silent Princess; otherwise may become Veggie Cream Soup",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Creamy Heart Soup,Any radish + Hydromelon + Voltfruit + Fresh Milk,Extra hearts / heat or shock modifiers may conflict,8,20,50,170,Adding certain items can change result,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Curry Pilaf,Hylian Rice + Goat Butter + Goron Spice,No default bonus,2,10,30,140,"Adding meat, vegetables, or mushrooms changes recipe",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Curry Rice,Hylian Rice + Goron Spice,No default bonus,2,14,20,150,"Adding meat, fish, Goat Butter, mushrooms, or vegetables changes recipe",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Fried Wild Greens,Any vegetable,Depends on vegetable,0,20,10,420,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Glazed Veggies,Any vegetable + Courser Bee Honey,Depends on vegetable,5,20,30,370,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Herb Sauté,Any vegetable + Goron Spice,Depends on vegetable,0,19,10,350,Adding meat or fish may override priority,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Pumpkin Stew,Fortified Pumpkin + Goat Butter + Fresh Milk + Tabantha Wheat,Defense boost,4,12,40,140,Always Tough if no other effect ingredients are added,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Salt-Grilled Greens,Any vegetable + Rock Salt,Depends on vegetable,0,19,10,350,Adding meat or fish may override priority,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Vegetable Curry,Any carrot or pumpkin + Goron Spice + Hylian Rice,Depends on vegetable,3,22,30,280,Adding meat or mushrooms overrides priority,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Vegetable Omelet,Any vegetable + Bird Egg + Goat Butter + Rock Salt,Depends on vegetable,2,14,30,210,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Vegetable Risotto,Any carrot or pumpkin + Goat Butter + Hylian Rice + Rock Salt,Depends on vegetable,3,14,30,190,Adding non-carrot/radish ingredients can override priority,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Veggie Cream Soup,Any pumpkin or carrot + Fresh Milk + Rock Salt,Depends on vegetable,1,21,20,300,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Vegetable-based,Veggie Rice Balls,Any vegetable + Hylian Rice,Depends on vegetable,2,25,10,350,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Cream of Mushroom Soup,Any mushroom + any vegetable + Fresh Milk + Rock Salt,Depends on ingredients,7,19,30,240,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Fragrant Mushroom Sauté,Any mushroom + Goron Spice,Depends on mushroom,4,8,20,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Glazed Mushrooms,Any mushroom + Courser Bee Honey,Depends on mushroom,5,28,30,200,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Mushroom Omelet,Any mushroom + Bird Egg + Goat Butter + Rock Salt,Depends on mushroom,3,15,30,170,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Mushroom Rice Balls,Any mushroom + Hylian Rice,Depends on mushroom,3,14,10,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Mushroom Risotto,Any mushroom + Goat Butter + Hylian Rice + Rock Salt,Depends on mushroom,3,6,30,170,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Mushroom-based,Salt-Grilled Mushrooms,Any mushroom + Rock Salt,Depends on mushroom,1,8,10,180,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Fruits,Copious Simmered Fruit,Any four different fruits,Depends on fruit,4,13,40,100,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Fruits,Spicy Sautéed Peppers,Spicy Pepper,Cold resistance,1,5,10,50,Max 12:30 low-level cold resistance with 5 peppers,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Fruits,Simmered Fruit,Any fruit,Depends on fruit,1,10,10,210,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Apple Pie,Apple + Goat Butter + Cane Sugar + Tabantha Wheat,No default bonus,3,12,30,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Carrot Cake,Any carrot + Goat Butter + Cane Sugar + Tabantha Wheat,Depends on carrot,3,15,40,210,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Egg Pudding,Bird Egg + Fresh Milk + Cane Sugar,No default bonus,3,15,30,230,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Egg Tart,Bird Egg + Goat Butter + Tabantha Wheat + Cane Sugar,No default bonus,4,10,30,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Fried Bananas,Mighty Bananas + Cane Sugar + Tabantha Wheat,Attack boost,3,15,30,230,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Fruit Cake,Apple or Wildberry + any other fruit + Cane Sugar + Tabantha Wheat,Depends on fruit,5,15,40,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Fruit Pie,Any fruit + Goat Butter + Cane Sugar + Tabantha Wheat,Depends on fruit,3,10,40,140,"Apples or pumpkins can produce Apple Pie, Pumpkin Pie, or Fruit Cake",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Energizing Honey Candy,Courser Bee Honey,Stamina recovery,2,18,20,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Energizing Honey Crepe,Courser Bee Honey + Tabantha Wheat + Bird Egg + Cane Sugar + Fresh Milk,Stamina recovery,10,10,70,70,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Honeyed Apple,Apple + Courser Bee Honey,Stamina recovery,5,17,30,120,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Honeyed Fruits,Any fruit + Courser Bee Honey,Stamina recovery,5,18,30,120,Adding apples produces Honeyed Apple,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Hot Buttered Apple,Apple + Goat Butter,No default bonus,2,5,70,70,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Nutcake,Acorn or Chickaloo Tree Nut + Goat Butter + Cane Sugar + Tabantha Wheat,No default bonus,3,12,30,130,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Plain Crepe,Tabantha Wheat + Bird Egg + Cane Sugar + Fresh Milk,No default bonus,5,14,30,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Pumpkin Pie,Fortified Pumpkin + Goat Butter + Cane Sugar + Tabantha Wheat,Defense boost,3,10,40,140,Always Tough if no other effect ingredients are added,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Sweets,Wildberry Crepe,Wildberry + Tabantha Wheat + Bird Egg + Cane Sugar + Fresh Milk,No default bonus,10,10,50,50,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Monster Food,Monster Soup,Monster Extract + Goat Butter + Fresh Milk + Tabantha Wheat,Monster Extract random effect,6,12,30,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Monster Food,Monster Curry,Monster Extract + Goron Spice + Hylian Rice,Monster Extract random effect,5,17,30,230,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Monster Food,Monster Rice Balls,Monster Extract + Hylian Rice + Rock Salt,Monster Extract random effect,0.25,17,20,220,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Monster Food,Monster Stew,Monster Extract + any meat + any seafood,Monster Extract random effect,0.25,20,40,360,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Monster Food,Monster Cake,Monster Extract + Cane Sugar + Goat Butter + Tabantha Wheat,Monster Extract random effect,0.25,11,30,140,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Other,Dubious Food,Monster parts or incompatible items,No default bonus,1,1,2,2,Failure result,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Other,Fairy Tonic,Fairy,Healing,7,Full heal with four fairies,2,2,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Other,Rock-Hard Food,Gems or wood,No default bonus,0.25,0.25,2,2,Failure result,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Other,Sautéed Nuts,Acorn or Chickaloo Tree Nut,No default bonus,0.5,2.5,8,50,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Other,Wheat Bread,Tabantha Wheat + Rock Salt,No default bonus,2,14,10,270,,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Elixir,Sneaky Elixir,Sunset Firefly + Monster or Guardian Part,Stealth Up,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Chilly Elixir,Winterwing Butterfly or Cold Darner + Monster or Guardian Part,Heat Resistance,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Electro Elixir,Electric Darner or Thunderwing Butterfly + Monster or Guardian Part,Shock Resistance,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Enduring Elixir,Tireless Frog + Monster or Guardian Part,Extra Stamina,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Energizing Elixir,Energetic Rhino Beetle or Restless Cricket + Monster or Guardian Part,Stamina Restoration,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Fireproof Elixir,Smotherwing Butterfly or Fireproof Lizard + Monster or Guardian Part,Flame Guard,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Hasty Elixir,Hot-Footed Frog or Hightail Lizard + Monster or Guardian Part,Movement Speed Up,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Hearty Elixir,Hearty Lizard + Monster or Guardian Part,Extra Hearts,Full Recovery,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Mighty Elixir,Bladed Rhino Beetle + Monster or Guardian Part,Attack Up,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Spicy Elixir,Warm Darner or Summerwing Butterfly + Monster or Guardian Part,Cold Resistance,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Tough Elixir,Rugged Rhino Beetle + Monster or Guardian Part,Defense Up,0,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Elixir,Fairy Tonic (with fillers),Fairy + optional gemstone / monster part / creature,Healing,7,,,,Monster part tier affects duration; critter count affects strength.,https://game8.co/games/Zelda-Breath-of-the-Wild/archives/293921
+Open-flame Food,Roasted Acorn,Acorn,No cooked buff; simple fire-cooked food,0.5,0.5,2,2,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Baked Apple,Apple,No cooked buff; simple fire-cooked food,0.75,0.75,3,3,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Armoranth,Armoranth,No cooked buff; simple fire-cooked food,0.5,0.5,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Big Radish,Big Hearty Radish,No cooked buff; simple fire-cooked food,6,6,24,24,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasted Big Hearty Truffle,Big Hearty Truffle,No cooked buff; simple fire-cooked food,4.5,4.5,24,24,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Tree Nut,Chickaloo Tree Nut,No cooked buff; simple fire-cooked food,0.5,0.5,2,2,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Chillshroom,Chillshroom,No cooked buff; simple fire-cooked food,0.75,0.75,6,6,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Endura Carrot,Endura Carrot,No cooked buff; simple fire-cooked food,3,3,38,38,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Endura Shroom,Endura Shroom,No cooked buff; simple fire-cooked food,1.5,1.5,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Lotus Seeds,Fleet-Lotus Seeds,No cooked buff; simple fire-cooked food,0.75,0.75,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Baked Fortified Pumpkin,Fortified Pumpkin,No cooked buff; simple fire-cooked food,0.75,0.75,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Hearty Durian,Hearty Durian,No cooked buff; simple fire-cooked food,4.5,4.5,12,12,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Radish,Hearty Radish,No cooked buff; simple fire-cooked food,3.75,3.75,12,12,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasted Hearty Truffle,Hearty Truffle,No cooked buff; simple fire-cooked food,3,3,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Hydromelon,Hydromelon,No cooked buff; simple fire-cooked food,0.75,0.75,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Hylian Shroom,Hylian Shroom,No cooked buff; simple fire-cooked food,0.75,0.75,3,3,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Ironshroom,Ironshroom,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Mighty Bananas,Mighty Bananas,No cooked buff; simple fire-cooked food,0.75,0.75,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Mighty Thistle,Mighty Thistle,No cooked buff; simple fire-cooked food,0.5,0.5,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Baked Palm Fruit,Palm Fruit,No cooked buff; simple fire-cooked food,1.5,1.5,6,6,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Razorshroom,Razorshroom,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Rushroom,Rushroom,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Silent Shroom,Silent Shroom,No cooked buff; simple fire-cooked food,0.75,0.75,3,3,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Charred Pepper,Spicy Pepper,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Stamella Shroom,Stamella Shroom,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Sunshroom,Sunshroom,No cooked buff; simple fire-cooked food,0.75,0.75,6,6,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Swift Carrot,Swift Carrot,No cooked buff; simple fire-cooked food,0.75,0.75,6,6,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Voltfruit,Voltfruit,No cooked buff; simple fire-cooked food,0.75,0.75,8,8,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Roasted Wildberry,Wildberry,No cooked buff; simple fire-cooked food,0.75,0.75,5,5,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Food,Toasty Zapshroom,Zapshroom,No cooked buff; simple fire-cooked food,0.75,0.75,6,6,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Carp,Armored Carp,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Carp,Armored Carp,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Porgy,Armored Porgy,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Porgy,Armored Porgy,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Blackened Crab,Bright-Eyed Crab,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Crab,Bright-Eyed Crab,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Trout,Chillfin Trout,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Trout,Chillfin Trout,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Hearty Bass,Hearty Bass,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Hearty Bass,Hearty Bass,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Blueshell Escargot,Hearty Blueshell Snail,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Icy Hearty Blueshell Snail,Hearty Blueshell Snail,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Hearty Salmon,Hearty Salmon,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Hearty Salmon,Hearty Salmon,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Bass,Hyrule Bass,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Bass,Hyrule Bass,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Blackened Crab,Ironshell Crab,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Crab,Ironshell Crab,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Carp,Mighty Carp,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Carp,Mighty Carp,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Porgy,Mighty Porgy,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Porgy,Mighty Porgy,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Bird Drumstick,Raw Bird Drumstick,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Bird Drumstick,Raw Bird Drumstick,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Bird Thigh,Raw Bird Thigh,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Bird Thigh,Raw Bird Thigh,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Seared Gourmet Steak,Raw Gourmet Meat,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Icy Gourmet Meat,Raw Gourmet Meat,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Seared Steak,Raw Meat,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Icy Meat,Raw Meat,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Seared Prime Steak,Raw Prime Meat,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Icy Prime Meat,Raw Prime Meat,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Whole Bird,Raw Whole Bird,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Whole Bird,Raw Whole Bird,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Blackened Crab,Razorclaw Crab,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Crab,Razorclaw Crab,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Carp,Sanke Carp,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Carp,Sanke Carp,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Trout,Sizzlefin Trout,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Trout,Sizzlefin Trout,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Sneaky River Escargot,Sneaky River Snail,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen River Snail,Sneaky River Snail,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Bass,Staminoka Bass,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Bass,Staminoka Bass,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Trout,Stealthfin Trout,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Trout,Stealthfin Trout,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Open-flame Protein,Roasted Trout,Voltfin Trout,No cooked buff; simple fire-cooked protein,,,,,"Created by fire/Death Mountain/fire weapon, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Frozen Protein,Frozen Trout,Voltfin Trout,Temporary heat resistance for 1:00,,,,,"Created by freezing raw protein, not cooking pot.",https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Chilly Fruit Pie,Any heat-resistance fruit + Goat Butter + Cane Sugar + Tabantha Wheat,Heat Resistance,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Chilly Mushroom Risotto,Chillshroom + Goat Butter + Hylian Rice + Rock Salt,Heat Resistance,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Electro Elixir,Electric Darner or Thunderwing Butterfly + Monster or Guardian Part,Shock Resistance,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Energizing Apple Pie,Apple + Goat Butter + Cane Sugar + Tabantha Wheat + stamina ingredient,Stamina recovery,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Energizing Crab Stir-Fry,Bright-Eyed Crab + Goron Spice,Stamina recovery,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Energizing Honeyed Apple,Apple + Courser Bee Honey,Stamina recovery,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Fireproof Elixir,Smotherwing Butterfly or Fireproof Lizard + Monster or Guardian Part,Flame Guard,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Hasty Veggie Cream Soup,Swift Carrot or other speed vegetable + Fresh Milk + Rock Salt,Movement Speed Up,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Hasty Vegetable Curry,Swift Carrot + Goron Spice + Hylian Rice,Movement Speed Up,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Hearty Clam Chowder,Hearty Blueshell Snail + Goat Butter + Fresh Milk + Tabantha Wheat,Extra Hearts,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Hearty Salmon Meunière,Hearty Salmon + Goat Butter + Tabantha Wheat,Extra Hearts,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Hearty Salmon Risotto,Hearty Salmon + Rock Salt + Hylian Rice + Goat Butter,Extra Hearts,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Mighty Fried Bananas,Mighty Bananas + Cane Sugar + Tabantha Wheat,Attack Up,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Spicy Meat Stew,Raw Meat + Goat Butter + Fresh Milk + Tabantha Wheat + Spicy Pepper or cold-resistance ingredient,Cold Resistance,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Spicy Mushroom Rice Balls,Sunshroom + Hylian Rice,Cold Resistance,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Tough Meat-Stuffed Pumpkin,Any meat + Fortified Pumpkin,Defense Up,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
+Poster/Variant,Tough Pumpkin Stew,Fortified Pumpkin + Goat Butter + Fresh Milk + Tabantha Wheat,Defense Up,,,,,Named poster/quest variant; mechanically follows base recipe template.,https://www.zeldadungeon.net/wiki/Breath_of_the_Wild_Recipes
