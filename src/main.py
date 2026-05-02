@@ -434,6 +434,16 @@ def add_or_update_inventory_item(inventory_path, inventory):
 
     print(f"Saved {item_name} with quantity {quantity}.")
 
+def update_inventory_until_done(inventory_path, inventory):
+    while True:
+        add_or_update_inventory_item(inventory_path, inventory)
+
+        keep_going = input("\nUpdate another inventory item? (y/n): ").strip().lower()
+
+        if keep_going != "y":
+            print("Finished updating inventory.")
+            break
+
 # Run the recipe planner. For option 2, print the top 15 numeric healing recipes, plus all matching weather/useful-effect recipes
 def main():
     inventory = load_inventory(inventory_path)
@@ -489,7 +499,7 @@ def main():
         print_grouped_recipe_output(makeable_recipes)
 
     elif choice == "3":
-        add_or_update_inventory_item(inventory_path, inventory)
+        update_inventory_until_done(inventory_path, inventory)
 
     elif choice == "4":
         print("Goodbye.")
